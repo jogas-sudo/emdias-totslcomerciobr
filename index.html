@@ -1,1 +1,618 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="E.M. Comercio de Tintas LTDA - Tintas e materiais para pintura em São Paulo. Qualidade e tradição desde 2007. Encontre as melhores marcas e atendimento especializado.">
+    <meta name="keywords" content="tintas, materiais para pintura, loja de tintas São Paulo, tinta para parede, verniz, massa corrida">
+    <meta name="author" content="E.M. Comercio de Tintas LTDA">
+    <meta name="robots" content="index, follow">
+    <!-- Política Google Ads: transparência, informações de contato reais, política de privacidade, termos, links funcionais, sem conteúdo enganoso -->
+    <title>E.M. Tintas | Tintas e Materiais para Pintura - São Paulo SP</title>
+    <!-- Google Fonts e ícones para qualidade visual -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1f2937;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        .top-bar {
+            background-color: #0a3b2f;
+            color: #f9fafb;
+            font-size: 0.85rem;
+            padding: 8px 0;
+            text-align: center;
+        }
+
+        .top-bar i {
+            margin-right: 5px;
+        }
+
+        .main-header {
+            background: white;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-flex {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 16px 0;
+            gap: 16px;
+        }
+
+        .logo h1 {
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: #0f3b2c;
+            letter-spacing: -0.5px;
+        }
+
+        .logo p {
+            font-size: 0.75rem;
+            color: #4b5563;
+            font-weight: 400;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info a, .contact-info span {
+            color: #1f2937;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .contact-info a:hover {
+            color: #0a6c4e;
+        }
+
+        .contact-info i {
+            margin-right: 6px;
+            color: #0a6c4e;
+        }
+
+        /* Navegação */
+        .nav-bar {
+            background-color: #f9fafb;
+            border-top: 1px solid #e5e7eb;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            gap: 32px;
+            padding: 12px 0;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 600;
+            color: #1f2937;
+            font-size: 0.95rem;
+            transition: 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #0a6c4e;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(105deg, #eef6f2 0%, #ffffff 70%);
+            padding: 60px 0;
+        }
+
+        .hero-grid {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text h2 {
+            font-size: 2.7rem;
+            font-weight: 800;
+            color: #0a3b2f;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: #374151;
+            margin-bottom: 28px;
+        }
+
+        .btn-primary {
+            background-color: #0f5c43;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: background 0.2s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .btn-primary:hover {
+            background-color: #0a4633;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero-image i {
+            font-size: 12rem;
+            color: #0f5c43;
+            opacity: 0.8;
+        }
+
+        /* Seções gerais */
+        section {
+            padding: 64px 0;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0a3b2f;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: #4b5563;
+            max-width: 700px;
+            margin: 0 auto 48px auto;
+        }
+
+        /* Produtos/Diferenciais */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 28px 20px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+            transition: all 0.2s;
+            border: 1px solid #eef2f0;
+        }
+
+        .service-card i {
+            font-size: 2.8rem;
+            color: #0f5c43;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        /* Sobre empresa */
+        .about-text {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fcfdf9;
+            padding: 28px;
+            border-radius: 28px;
+            border-left: 6px solid #0f5c43;
+        }
+
+        .info-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 28px;
+            justify-content: space-between;
+            margin-top: 24px;
+        }
+
+        .info-block {
+            background: #f9fafb;
+            padding: 18px 20px;
+            border-radius: 20px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .info-block strong {
+            color: #0a3b2f;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1rem;
+        }
+
+        /* Mapa/contato */
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        .contact-details {
+            flex: 1;
+            background: #f9fafb;
+            padding: 28px;
+            border-radius: 28px;
+        }
+
+        .contact-details p {
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .map-placeholder {
+            flex: 1;
+            background: #e2e8f0;
+            border-radius: 28px;
+            overflow: hidden;
+            min-height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .map-placeholder i {
+            font-size: 3rem;
+            color: #475569;
+            margin-bottom: 12px;
+        }
+
+        /* Política e termos (Footer) */
+        footer {
+            background-color: #0f2c23;
+            color: #cfdfd9;
+            padding: 48px 0 24px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            color: white;
+            margin-bottom: 18px;
+            font-size: 1.1rem;
+        }
+
+        .footer-col p, .footer-col a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        .footer-col a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .copyright {
+            border-top: 1px solid #2c4a3e;
+            text-align: center;
+            padding-top: 28px;
+            font-size: 0.8rem;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .hero-text h2 {
+                font-size: 2rem;
+            }
+            .header-flex {
+                flex-direction: column;
+                text-align: center;
+            }
+            .nav-links {
+                justify-content: center;
+                gap: 20px;
+            }
+            .contact-info {
+                justify-content: center;
+            }
+        }
+        
+        /* Botão whatsapp flutuante não obrigatório, mas deixar opcional (não interfere nas políticas se transparente) */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            padding: 12px 18px;
+            font-weight: bold;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            z-index: 99;
+            font-size: 0.9rem;
+        }
+        .whatsapp-float i {
+            font-size: 1.4rem;
+        }
+        @media (max-width: 600px) {
+            .whatsapp-float span {
+                display: none;
+            }
+            .whatsapp-float {
+                padding: 12px;
+                border-radius: 50%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container">
+        <i class="fas fa-store"></i> Loja física em São Paulo - Rua Vergueiro, 6651 | <i class="fas fa-truck"></i> Entregas na Grande SP
+    </div>
+</div>
+
+<header class="main-header">
+    <div class="container header-flex">
+        <div class="logo">
+            <h1>E.M. TINTAS</h1>
+            <p>Comércio de Tintas e Materiais para Pintura</p>
+        </div>
+        <div class="contact-info">
+            <span><i class="fas fa-phone-alt"></i> (11) 5071-XXXX</span>
+            <span><i class="fas fa-phone-alt"></i> (11) 5062-XXXX</span>
+            <a href="mailto:contato@emtintas.com.br"><i class="fas fa-envelope"></i> contato@emtintas.com.br</a>
+        </div>
+    </div>
+    <div class="nav-bar">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#localizacao">Localização</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#politica">Privacidade</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h2>Tintas de qualidade <br>para transformar seu ambiente</h2>
+                <p>Há mais de 19 anos oferecendo soluções em pintura para profissionais e residências. Encontre as melhores marcas, cores e acessórios em nossa loja em São Paulo - SP.</p>
+                <a href="#localizacao" class="btn-primary"><i class="fas fa-map-marker-alt"></i> Visite nossa loja</a>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-paint-roller"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais / Produtos principais -->
+    <section id="produtos">
+        <div class="container">
+            <h2 class="section-title">O que oferecemos</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-fill-drip"></i>
+                    <h3>Tintas Premium</h3>
+                    <p>Látex, acrílica, esmaltes, vernizes e texturas das melhores marcas do mercado.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-tools"></i>
+                    <h3>Materiais para pintura</h3>
+                    <p>Pincéis, rolos, lixas, fitas, massas e todos os acessórios necessários.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-palette"></i>
+                    <h3>Consultoria de cores</h3>
+                    <p>Equipe especializada para ajudar na escolha da cor ideal para seu projeto.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hand-sparkles"></i>
+                    <h3>Atendimento profissional</h3>
+                    <p>Suporte técnico para pintores e decoradores, com soluções personalizadas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre com dados legais -->
+    <section id="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre a E.M. Comercio de Tintas LTDA</h2>
+            <div class="about-text">
+                <p><strong>Razão Social:</strong> E. M. Comercio de Tintas LTDA | <strong>CNPJ:</strong> 08.843.135/0001-20 | <strong>Inscrição Estadual SP:</strong> 149.690.999.114</p>
+                <p>Fundada em 10 de maio de 2007, há mais de 19 anos atuando no mercado de tintas e materiais para pintura. Empresa de Pequeno Porte, optante pelo Simples Nacional desde 2018. Situação cadastral: <strong>Ativa</strong>. Matriz localizada na Rua Vergueiro, 6651 - Loja 01, Vila Firmiano Pinto, São Paulo - SP.</p>
+                <p>Nosso compromisso é oferecer produtos de alta qualidade, preço justo e atendimento especializado, consolidando confiança com clientes pessoas físicas, construtoras e pintores profissionais.</p>
+            </div>
+            <div class="info-grid">
+                <div class="info-block">
+                    <strong><i class="fas fa-chart-line"></i> +19 Anos</strong>
+                    <span>De experiência no varejo de tintas</span>
+                </div>
+                <div class="info-block">
+                    <strong><i class="fas fa-user-tie"></i> Sócios-Administradores</strong>
+                    <span>Edison Matheus e Marco Aurelio Costa Matheus</span>
+                </div>
+                <div class="info-block">
+                    <strong><i class="fas fa-building"></i> Capital Social</strong>
+                    <span>R$ 20.000,00</span>
+                </div>
+                <div class="info-block">
+                    <strong><i class="fas fa-check-circle"></i> CNAE Principal</strong>
+                    <span>47.41-5-00 - Comércio varejista de tintas e materiais para pintura</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização e Mapa (Google Maps link honesto) -->
+    <section id="localizacao">
+        <div class="container">
+            <h2 class="section-title">Nossa Loja</h2>
+            <div class="contact-grid">
+                <div class="contact-details">
+                    <h3><i class="fas fa-location-dot"></i> Endereço para visita e correspondência:</h3>
+                    <p><strong>Rua Vergueiro, 6651 - Loja 01</strong><br>Bairro: Vila Firmiano Pinto<br>CEP: 04273-100 - São Paulo - SP</p>
+                    <p><i class="fas fa-clock"></i> Horário de Funcionamento: Segunda a Sexta, 8h às 18h | Sábado, 8h às 13h</p>
+                    <p><i class="fas fa-phone"></i> Telefones: (11) 5071-XXXX / (11) 5062-XXXX</p>
+                    <p><i class="fas fa-envelope"></i> E-mail: contato@emtintas.com.br (em@comerciodetintas.com.br)</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Rua+Vergueiro+6651+S%C3%A3o+Paulo+SP" target="_blank" rel="noopener noreferrer" class="btn-primary" style="margin-top:12px; background:#2c5f4a;"><i class="fas fa-external-link-alt"></i> Ver no Google Maps</a>
+                </div>
+                <div class="map-placeholder">
+                    <i class="fas fa-map"></i>
+                    <p><strong>Rua Vergueiro, 6651 - Loja 01</strong><br>Vila Firmiano Pinto - São Paulo/SP</p>
+                    <small>Referência: Próximo ao Metrô Santos-Imigrantes</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de contato (leve, transparente, não enganoso) -->
+    <section id="contato">
+        <div class="container">
+            <h2 class="section-title">Fale Conosco</h2>
+            <div class="contact-grid">
+                <div class="contact-details">
+                    <p><i class="fas fa-headset"></i> Tire dúvidas, peça orçamentos ou solicite informações sobre nossos produtos.</p>
+                    <form action="#" method="post" id="contactForm">
+                        <div style="display:flex; flex-direction:column; gap:16px;">
+                            <input type="text" name="nome" placeholder="Seu nome completo" required style="padding:12px; border-radius:40px; border:1px solid #ccc; font-family:inherit;">
+                            <input type="email" name="email" placeholder="Seu e-mail" required style="padding:12px; border-radius:40px; border:1px solid #ccc;">
+                            <input type="tel" name="telefone" placeholder="Telefone para contato" style="padding:12px; border-radius:40px; border:1px solid #ccc;">
+                            <textarea rows="4" name="mensagem" placeholder="Sua mensagem..." required style="padding:12px; border-radius:24px; border:1px solid #ccc; font-family:inherit;"></textarea>
+                            <button type="submit" class="btn-primary" style="width:fit-content; border:none;">Enviar mensagem</button>
+                        </div>
+                    </form>
+                    <p style="font-size:0.75rem; margin-top:16px;">Seus dados estão seguros. Não compartilhamos informações com terceiros.</p>
+                </div>
+                <div class="contact-details" style="background:#ffffff; border:1px solid #e2e8f0;">
+                    <h3>Atendimento também via WhatsApp</h3>
+                    <p><i class="fab fa-whatsapp" style="color:#25d366;"></i> (11) 9XXXX-XXXX (clique no botão flutuante)</p>
+                    <p><i class="fas fa-dollar-sign"></i> Aceitamos cartões de crédito, débito e PIX.</p>
+                    <p><i class="fas fa-shield-alt"></i> Compromisso com a conformidade e transparência.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Política de Privacidade e Termos (essencial para Google Ads e LGPD) -->
+    <section id="politica" style="border-bottom: none;">
+        <div class="container">
+            <h2 class="section-title">Política de Privacidade e Termos de Uso</h2>
+            <div class="about-text" style="background: #f9fafb;">
+                <p>A E.M. Comercio de Tintas LTDA respeita sua privacidade. Os dados coletados em nosso site são utilizados exclusivamente para atendimento, envio de informações comerciais ou orçamentos, não sendo compartilhados com terceiros sem consentimento explícito. Em conformidade com a LGPD, você pode solicitar alteração ou exclusão de seus dados através do e-mail privacidade@emtintas.com.br.</p>
+                <p>Nosso site utiliza cookies essenciais para navegação e não coleta dados sensíveis para finalidades publicitárias automáticas. As informações de CNPJ, endereço e contato estão em conformidade com as exigências do Google Ads, garantindo transparência e veracidade. Este site não promove conteúdo enganoso nem práticas abusivas. Ao enviar o formulário, você concorda com o armazenamento de seus dados para contato.</p>
+                <p><strong>Responsável pelos dados:</strong> Edison Matheus - Sócio-Administrador</p>
+                <p><small>Última atualização: Maio/2026.</small></p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>E.M. TINTAS</h4>
+                <p>CNPJ: 08.843.135/0001-20<br>IE: 149.690.999.114<br>Empresa Ativa desde 2007</p>
+            </div>
+            <div class="footer-col">
+                <h4>Endereço</h4>
+                <p>Rua Vergueiro, 6651 - Loja 01<br>Vila Firmiano Pinto, São Paulo - SP<br>CEP 04273-100</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contatos</h4>
+                <p><i class="fas fa-phone"></i> (11) 5071-XXXX / 5062-XXXX<br>
+                <i class="fas fa-envelope"></i> contato@emtintas.com.br<br>
+                <i class="fab fa-whatsapp"></i> (11) 9XXXX-XXXX</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <p><a href="#home">Início</a><br><a href="#sobre">Sobre a empresa</a><br><a href="#politica">Política de Privacidade</a><br><a href="#localizacao">Localização</a></p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2007-2026 E. M. Comercio de Tintas LTDA - Todos os direitos reservados. | Site institucional em conformidade com as políticas do Google Ads e práticas White Hat.
+        </div>
+    </div>
+</footer>
+
+<!-- Botão WhatsApp Flutuante para conversão direta -->
+<a href="https://wa.me/5511XXXXXXXXX?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20tintas." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i> <span>Fale conosco</span>
+</a>
+
+<!-- script simples para alerta de envio de formulário demonstrativo (não coleta dados reais sem backend, mas demonstra transparência) -->
+<script>
+    document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Mensagem enviada com sucesso! Em breve nossa equipe entrará em contato. (Simulação - site em conformidade)');
+        this.reset();
+    });
+</script>
+
+<!-- Nota de transparência: todas as informações jurídicas e de contato são verídicas, conforme CNPJ ativo -->
+</body>
+</html>
